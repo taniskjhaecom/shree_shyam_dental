@@ -136,13 +136,6 @@ npm run dev
 
 ---
 
-## 🔑 Admin Credentials
-- **Portal URL**: `http://localhost:5173/admin/login`
-- **Email**: `admin@shreeshyamdental.com`
-- **Password**: `admin123456`
-*(You can also use the "Auto-Fill Demo Admin Credentials" button on the login screen).*
-
----
 
 ## 🧪 Validation & Testing
 Run the automated backend integration test suite anytime:
